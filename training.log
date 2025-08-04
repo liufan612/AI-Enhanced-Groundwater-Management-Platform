@@ -1,0 +1,24 @@
+2025-08-04 13:54:39,029 - src.training.trainer - INFO - Starting training...
+2025-08-04 13:54:39,029 - src.training.trainer - INFO - Preparing data...
+2025-08-04 13:54:39,045 - src.training.trainer - INFO - Training samples: 78
+2025-08-04 13:54:39,045 - src.training.trainer - INFO - Validation samples: 19
+2025-08-04 13:54:39,045 - src.training.trainer - INFO - Initializing model...
+2025-08-04 13:54:39,101 - src.training.trainer - INFO - Model parameters: 388,644
+2025-08-04 13:55:16,187 - src.training.trainer - INFO - Starting training...
+2025-08-04 13:55:16,187 - src.training.trainer - INFO - Preparing data...
+2025-08-04 13:55:16,203 - src.training.trainer - INFO - Training samples: 78
+2025-08-04 13:55:16,203 - src.training.trainer - INFO - Validation samples: 19
+2025-08-04 13:55:16,203 - src.training.trainer - INFO - Initializing model...
+2025-08-04 13:55:16,259 - src.training.trainer - INFO - Model parameters: 388,644
+2025-08-04 13:55:18,123 - src.training.trainer - INFO - New best model saved with R2: -0.0531
+2025-08-04 13:55:18,124 - src.training.trainer - INFO - Epoch   0/5 | Time:   1.9s | Train R2: -51.6127 | Val R2: -0.0531 | High R2: 0.0000 | LR: 9.0e-04
+2025-08-04 13:55:19,758 - src.training.trainer - INFO - Epoch   1/5 | Time:   1.6s | Train R2: -6.5385 | Val R2: -3.9629 | High R2: 0.0000 | LR: 6.5e-04
+2025-08-04 13:55:21,344 - src.training.trainer - INFO - New best model saved with R2: -0.0396
+2025-08-04 13:55:21,344 - src.training.trainer - INFO - Epoch   2/5 | Time:   1.6s | Train R2: -2.8866 | Val R2: -0.0396 | High R2: 0.0000 | LR: 3.5e-04
+2025-08-04 13:55:22,956 - src.training.trainer - INFO - Epoch   3/5 | Time:   1.6s | Train R2: -2.6139 | Val R2: -0.2861 | High R2: 0.0000 | LR: 9.6e-05
+2025-08-04 13:55:24,493 - src.training.trainer - INFO - Epoch   4/5 | Time:   1.5s | Train R2: -2.0511 | Val R2: -0.8325 | High R2: 0.0000 | LR: 1.0e-06
+2025-08-04 13:55:24,493 - src.training.trainer - INFO - Training completed!
+2025-08-04 13:55:24,493 - src.training.trainer - INFO - Best overall R2: -0.0396
+2025-08-04 13:55:24,493 - src.training.trainer - INFO - Best high concentration R2: 0.0000
+2025-08-04 13:55:24,493 - src.training.trainer - INFO - Target achieved: False
+2025-08-04 13:55:24,493 - src.training.trainer - INFO - Improvement needed: 0.7396

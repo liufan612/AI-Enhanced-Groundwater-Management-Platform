@@ -1,0 +1,48 @@
+# Configuration file for AI-Enhanced Groundwater Management Platform
+
+# Data Configuration
+data_config:
+  model_dir: "./model"
+  obs_file: "./obs/obs.csv"
+  head_data_file: "gwf.hds"
+  centers_file: "centers.h5"
+  
+  # Concentration data characteristics
+  concentration_stats:
+    low_threshold: 7.2e-06  # 75% of data below this
+    high_threshold: 0.17    # Only 5% above this
+    data_range: [1e-13, 8.0]  # 13 orders of magnitude
+    
+# Model Configuration
+model_config:
+  input_features: 18  # 14 base + 2 head + 2 concentration from previous timesteps
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.1
+  attention_heads: 4
+  
+# Training Configuration  
+training_config:
+  batch_size: 32
+  learning_rate: 0.001
+  num_epochs: 5  # Reduced for testing
+  early_stopping_patience: 3
+  validation_split: 0.2
+  
+  # Loss function weights
+  loss_weights:
+    focal_weight: 0.3
+    balanced_weight: 0.3
+    quantile_weight: 0.2
+    adaptive_wing_weight: 0.2
+    
+# Evaluation Configuration
+eval_config:
+  target_r2: 0.7  # Target R2 score
+  stratify_by_concentration: true
+  high_conc_threshold: 0.17
+  metrics:
+    - r2_score
+    - mape
+    - rmse
+    - mae
